@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/nyaruka/phonenumbers/v2` is a general-purpose library, not a Laravel package. A Go port of libphonenumber; wrap it in a custom validation rule.",
+            "status": "ported",
+            "name": "github.com/f4llenz/laravel-phone-go",
+            "url": "https://github.com/f4llenz/laravel-phone-go",
+            "notes": "Port of laravel-phone 6.1.0: the phone validation rule, an E.164 number type with formatting and type checks, and a model field. No raw-number cast. Early release (v0.x).",
             "alternatives": [
                 {
                     "name": "github.com/nyaruka/phonenumbers/v2",
